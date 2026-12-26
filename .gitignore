@@ -1,0 +1,49 @@
+# ================= Keil MDK 编译产物 =================
+*.o
+*.d
+*.crf
+*.axf
+*.dep
+*.lst
+*.map
+*.lnp
+*.htm
+*.build_log.htm
+*.fed
+*.tra
+*.__i
+*.iex
+*.scvd
+*.plg
+
+# 编译输出的可执行镜像（如不需要把固件放进代码仓库）
+*.hex
+*.bin
+*.elf
+
+# ================= Keil 个人界面与调试缓存 =================
+# 保留 *.uvprojx（工程配置，必须上传），忽略个人窗口布局和调试记录
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.bak
+JLinkLog.txt
+EventRecorderStub.scvd
+
+# 自动生成的文件夹
+DebugConfig/
+Listings/
+Objects/
+**/RTE/
+
+# ================= STM32CubeMX 缓存 =================
+# 保留 *.ioc（芯片配置，必须上传）
+.mxproject
+*.tmp
+
+# ================= 本地工具 / IDE 缓存 =================
+.vscode/
+.workbuddy/
+.claude/
+*.log
+*.lock
