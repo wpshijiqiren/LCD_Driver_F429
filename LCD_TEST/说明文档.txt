@@ -1,0 +1,11 @@
+@ws
+@2025-10-5
+@图书馆
+
+1、void LCD_ShowHz(uint16_t x, uint16_t y, uint8_t num, uint8_t size, uint8_t mode)是逐列显示中文的函数;用字模软件生成 阴码-逐列式-顺向-C51
+void Show_Chinese1(uint16_t x, uint16_t y, const uint8_t *font, uint16_t color, uint16_t bg_color)是逐行显示中文的函数；用字模软件生成 阴码-逐行式-顺向-C51
+2、void Show_ChineseString(uint16_t x, uint16_t y, const uint8_t *fonts[], 
+                       uint16_t count, uint16_t color, uint16_t bg_color, uint8_t spacing)是将多个Show_Chinese1进行整合，一次性显示多个汉字的函数
+
+
+注：上述代码经过STM32F103ZET6精英板验证，基本上没啥问题；可以通过cubemx进行更改；
